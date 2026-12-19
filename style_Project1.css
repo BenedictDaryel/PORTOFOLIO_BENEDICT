@@ -1,0 +1,329 @@
+/* ================= PROJECT DETAIL ================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+.project-detail-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+/* Project Hero */
+
+.project-detail-hero {
+    padding: 160px 20px 90px;
+    background-color: #f8f9fa;
+    text-align: center;
+}
+
+.project-detail-hero h1 {
+    font-size: 52px;
+    margin-bottom: 10px;
+}
+
+.highlight {
+    color: #ff6b6b;
+}
+
+.section-label {
+    display: inline-block;
+    color: #ff6b6b;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.project-subtitle {
+    font-size: 22px;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.project-description {
+    max-width: 750px;
+    margin: 0 auto;
+
+    font-size: 17px;
+    color: #666;
+
+    line-height: 1.8;
+}
+
+
+/* Project Information */
+
+.project-info-section {
+    padding: 70px 20px;
+    background-color: #fff;
+}
+
+.project-info-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+.project-info-card {
+    padding: 25px;
+
+    background-color: #f8f9fa;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-info-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.project-info-card h3 {
+    font-size: 17px;
+
+    margin-bottom: 10px;
+}
+
+.project-info-card p {
+    color: #666;
+
+    font-size: 15px;
+}
+
+
+/* Project About */
+
+.project-about-section {
+    padding: 90px 20px;
+
+    background-color: #f1f2f6;
+}
+
+.project-about-section h2,
+.project-gallery-section h2,
+.project-learning-section h2 {
+    font-size: 38px;
+
+    margin-bottom: 25px;
+}
+
+.project-about-section p {
+    max-width: 850px;
+
+    color: #555;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    margin-bottom: 20px;
+}
+
+
+/* Gallery */
+
+.project-gallery-section {
+    padding: 90px 20px;
+
+    background-color: #fff;
+}
+
+.gallery-description {
+    color: #666;
+
+    margin-bottom: 35px;
+}
+
+.project-gallery {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 30px;
+}
+
+.gallery-item {
+    overflow: hidden;
+
+    border-radius: 12px;
+
+    background-color: #f8f9fa;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.gallery-item img {
+    width: 100%;
+
+    display: block;
+
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.gallery-item:hover img {
+    transform: scale(1.03);
+}
+
+
+/* Learning */
+
+.project-learning-section {
+    padding: 90px 20px;
+
+    background-color: #f1f2f6;
+}
+
+.learning-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.learning-card {
+    background-color: #fff;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.learning-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+.learning-card h3 {
+    font-size: 21px;
+
+    margin-bottom: 12px;
+}
+
+.learning-card p {
+    color: #666;
+
+    line-height: 1.7;
+}
+
+
+/* Back Button */
+
+.project-back-section {
+    padding: 60px 20px;
+
+    text-align: center;
+
+    background-color: #fff;
+}
+
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.cta-btn {
+    display: inline-block;
+
+    padding: 12px 25px;
+
+    border-radius: 6px;
+
+    font-size: 16px;
+    font-weight: 500;
+
+    transition: all 0.3s ease;
+}
+
+.secondary-btn {
+    border: 2px solid #ff6b6b;
+    color: #ff6b6b;
+    background-color: transparent;
+}
+
+.secondary-btn:hover {
+    background-color: #ff6b6b;
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+/* Animations */
+
+@keyframes heroEnter {
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.reveal-hero {
+    animation: heroEnter 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.65s ease, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .project-detail-hero {
+        padding: 130px 25px 70px;
+    }
+
+    .project-detail-hero h1 {
+        font-size: 38px;
+    }
+
+    .project-info-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .project-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .learning-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-about-section h2,
+    .project-gallery-section h2,
+    .project-learning-section h2 {
+        font-size: 30px;
+    }
+}
