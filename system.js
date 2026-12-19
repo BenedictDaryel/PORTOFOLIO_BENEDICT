@@ -56,7 +56,7 @@ const translations = {
         exp_label: "PENGALAMAN",
         exp_heading: "Pengalaman <span class=\"highlight\">Kerja</span>",
         exp1_role: "Teknisi Komputer & Printer",
-        exp1_status: "Saat Ini",
+        exp1_status: "2026",
         exp1_li1: "Mendiagnosis dan menangani masalah perangkat keras serta perangkat lunak komputer.",
         exp1_li2: "Melakukan perawatan dan perbaikan komputer serta printer.",
         exp1_li3: "Menginstal sistem operasi, driver, dan aplikasi.",
